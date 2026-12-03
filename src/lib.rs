@@ -3,7 +3,7 @@
 //! and desktop persona assets for SigmaOS.
 //!
 //! Provides:
-//! - Persona brand specifications (Omarchy, Mint, Arch, Sovereign)
+//! - Persona brand specifications (SigmaOS, Mint, Arch, Sovereign)
 //! - Color palette representations and hex/RGB parsing
 //! - Icon and wallpaper asset resolution with fallbacks
 //! - SVG brand logo generators
@@ -186,12 +186,12 @@ impl Default for BrandManager {
 
         // Register core personas
         mgr.register_persona(PersonaBrand {
-            name: "omarchy".into(),
-            display_name: "SigmaOS Omarchy".into(),
+            name: "sigmaos".into(),
+            display_name: "SigmaOS SigmaOS".into(),
             tagline: "Aesthetic Wayland-First Power-User Persona".into(),
             default_palette: "catppuccin-mocha".into(),
-            icon_name: "distributor-logo-omarchy".into(),
-            wallpaper_default: "assets/wallpapers/omarchy-catppuccin.png".into(),
+            icon_name: "distributor-logo-sigmaos".into(),
+            wallpaper_default: "assets/wallpapers/sigmaos-catppuccin.png".into(),
         });
 
         mgr.register_persona(PersonaBrand {
@@ -319,7 +319,7 @@ mod tests {
     #[test]
     fn test_brand_manager_defaults() {
         let mgr = BrandManager::new();
-        assert!(mgr.list_personas().contains(&"omarchy"));
+        assert!(mgr.list_personas().contains(&"sigmaos"));
         assert!(mgr.list_personas().contains(&"sovereign"));
         assert!(mgr.list_palettes().contains(&"catppuccin-mocha"));
         assert!(mgr.list_palettes().contains(&"sovereign-dark"));
@@ -328,7 +328,7 @@ mod tests {
     #[test]
     fn test_persona_palette_lookup() {
         let mgr = BrandManager::new();
-        let p = mgr.get_persona("omarchy").unwrap();
+        let p = mgr.get_persona("sigmaos").unwrap();
         assert_eq!(p.default_palette, "catppuccin-mocha");
 
         let pal = mgr.get_palette(&p.default_palette).unwrap();
@@ -338,9 +338,9 @@ mod tests {
     #[test]
     fn test_generate_svg_badge() {
         let mgr = BrandManager::new();
-        let svg = mgr.generate_svg_badge("omarchy").unwrap();
+        let svg = mgr.generate_svg_badge("sigmaos").unwrap();
         assert!(svg.starts_with("<svg"));
-        assert!(svg.contains("SigmaOS Omarchy"));
+        assert!(svg.contains("SigmaOS SigmaOS"));
         assert!(svg.contains("Σ"));
         assert!(svg.ends_with("</svg>"));
     }
