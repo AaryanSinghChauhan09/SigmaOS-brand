@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CC-BY-SA-4.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-brand — Visual identity, themes, logos, color palettes,
 //! and desktop persona assets for SigmaOS.
 //!
