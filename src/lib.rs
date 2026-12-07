@@ -58,9 +58,12 @@ impl Color {
     pub fn from_hex(hex: &str) -> Result<Self, BrandError> {
         let s = hex.strip_prefix('#').unwrap_or(hex);
         if s.len() == 6 {
-            let r = u8::from_str_radix(&s[0..2], 16).map_err(|_| BrandError::InvalidHexColor(hex.to_string()))?;
-            let g = u8::from_str_radix(&s[2..4], 16).map_err(|_| BrandError::InvalidHexColor(hex.to_string()))?;
-            let b = u8::from_str_radix(&s[4..6], 16).map_err(|_| BrandError::InvalidHexColor(hex.to_string()))?;
+            let r = u8::from_str_radix(&s[0..2], 16)
+                .map_err(|_| BrandError::InvalidHexColor(hex.to_string()))?;
+            let g = u8::from_str_radix(&s[2..4], 16)
+                .map_err(|_| BrandError::InvalidHexColor(hex.to_string()))?;
+            let b = u8::from_str_radix(&s[4..6], 16)
+                .map_err(|_| BrandError::InvalidHexColor(hex.to_string()))?;
             Ok(Self { r, g, b })
         } else if s.len() == 3 {
             let r_ch = s.chars().nth(0).unwrap();
@@ -99,7 +102,7 @@ impl ColorPalette {
     pub fn catppuccin_mocha() -> Self {
         Self {
             name: "catppuccin-mocha".into(),
-            background: Color::new(30, 30, 46),   // #1e1e2e
+            background: Color::new(30, 30, 46),    // #1e1e2e
             foreground: Color::new(205, 214, 244), // #cdd6f4
             accent: Color::new(137, 180, 250),     // #89b4fa
             secondary: Color::new(245, 194, 231),  // #f5c2e7
@@ -112,7 +115,7 @@ impl ColorPalette {
     pub fn sovereign_dark() -> Self {
         Self {
             name: "sovereign-dark".into(),
-            background: Color::new(10, 10, 15),   // #0a0a0f
+            background: Color::new(10, 10, 15),    // #0a0a0f
             foreground: Color::new(220, 220, 230), // #dcdce6
             accent: Color::new(99, 102, 241),      // #6366f1
             secondary: Color::new(168, 85, 247),   // #a855f7
@@ -125,7 +128,7 @@ impl ColorPalette {
     pub fn mint_y() -> Self {
         Self {
             name: "mint-y".into(),
-            background: Color::new(47, 52, 63),   // #2f343f
+            background: Color::new(47, 52, 63),    // #2f343f
             foreground: Color::new(211, 218, 227), // #d3dae3
             accent: Color::new(141, 198, 63),      // #8dc63f
             secondary: Color::new(43, 146, 203),   // #2b92cb
@@ -138,7 +141,7 @@ impl ColorPalette {
     pub fn arch_minimal() -> Self {
         Self {
             name: "arch-minimal".into(),
-            background: Color::new(24, 25, 26),   // #18191a
+            background: Color::new(24, 25, 26),    // #18191a
             foreground: Color::new(240, 240, 240), // #f0f0f0
             accent: Color::new(23, 147, 209),      // #1793d1
             secondary: Color::new(51, 162, 220),   // #33a2dc
@@ -247,11 +250,15 @@ impl BrandManager {
     }
 
     pub fn get_palette(&self, name: &str) -> Result<&ColorPalette, BrandError> {
-        self.palettes.get(name).ok_or_else(|| BrandError::PaletteNotFound(name.to_string()))
+        self.palettes
+            .get(name)
+            .ok_or_else(|| BrandError::PaletteNotFound(name.to_string()))
     }
 
     pub fn get_persona(&self, name: &str) -> Result<&PersonaBrand, BrandError> {
-        self.personas.get(name).ok_or_else(|| BrandError::PersonaNotFound(name.to_string()))
+        self.personas
+            .get(name)
+            .ok_or_else(|| BrandError::PersonaNotFound(name.to_string()))
     }
 
     pub fn list_personas(&self) -> Vec<&str> {
