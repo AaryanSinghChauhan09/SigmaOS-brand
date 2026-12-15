@@ -1,8 +1,20 @@
+[component]
 name = "SigmaOS-brand"
-schema_version = 1
-responsibility = "visual identity, logos, themes, screenshots, and marketing assets"
-integration_repository = "https://github.com/AaryanSinghChauhan09/SigmaOS"
-canonical_branch = "main"
+tier = 4
 stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Visual identity, logos, themes, screenshots, and marketing assets"
+upstream = []
+schema_version = 1
+canonical_branch = "main"
+integration_repository = "https://github.com/AaryanSinghChauhan09/SigmaOS"
+
+[contract]
+provides = ["brand_assets"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
 status = "Implemented"
-license = "CC-BY-SA-4.0"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
