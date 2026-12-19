@@ -1,6 +1,6 @@
 ---
 name: sigmaos-brand-maintenance
-description: Maintain SigmaOS-brand (system): Visual identity, logos, themes, screenshots, and marketing assets
+description: "Maintain SigmaOS-brand (system): Visual identity, logos, themes, screenshots, and marketing assets"
 ---
 
 # SigmaOS-brand Maintenance & Parity Skill
