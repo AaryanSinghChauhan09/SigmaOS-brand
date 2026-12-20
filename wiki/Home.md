@@ -1,6 +1,6 @@
 # SigmaOS-brand
 
-SigmaOS component
+Visual identity, logos, themes, screenshots, and marketing assets.
 
 ## Overview
 
