@@ -4,7 +4,7 @@ Visual identity, logos, themes, screenshots, and marketing assets.
 
 ## Overview
 
-`SigmaOS-brand` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-brand` — Visual identity, logos, themes, screenshots, and marketing assets. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
