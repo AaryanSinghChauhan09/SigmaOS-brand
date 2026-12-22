@@ -4,7 +4,7 @@ Visual identity, logos, themes, screenshots, and marketing assets
 
 ## Component contract
 
-- **Provides:** brand_assets
+- **Provides:** `brand_assets`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
