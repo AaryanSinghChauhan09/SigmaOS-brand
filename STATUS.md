@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Visual identity, logos, themes, screenshots, and product assets
+- **Description:** Visual identity, logos, themes, screenshots, and marketing assets
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-brand` · Version `0.1.0` · Kind `brand_assets` · Category `Utilities`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
