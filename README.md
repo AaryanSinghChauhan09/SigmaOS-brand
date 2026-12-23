@@ -3,7 +3,7 @@
 - **Description:** Visual identity, logos, themes, screenshots, and marketing assets
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~480 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `brand_assets`
 - **Depends on:** `SigmaOS-system`
 
